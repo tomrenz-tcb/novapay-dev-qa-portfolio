@@ -66,6 +66,8 @@ number of cents, never a float.
   can cause reporting issues and can cause issues with final totals over a long period of time and missing deposits.
 
 ---
-Tom Renz · www.linkedin.com/in/tirenz
+Tom Renz · www.linkedin.com/in/tirenz 
+
+See the published story on [Medium.com](https://medium.com/@TomRenz/novapay-ai-agent-driven-bug-fix-regression-testing-on-aws-e9888b9e776c) 
 
 Built hands-on during the AI Agents Bootcamp (The Cloud Bootcamp).
